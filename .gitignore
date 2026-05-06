@@ -1,0 +1,17 @@
+# Google Drive metadata
+desktop.ini
+*.tmp
+~$*
+
+# Secrets
+.env
+*.key
+credentials.*
+
+# AI agent local files
+.claude/
+.codex/
+
+# Node.js
+node_modules/
+package-lock.json
